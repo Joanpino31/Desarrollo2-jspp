@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Azure Cloud — Mini sitio</title>
+  <meta name="description" content="Introducción a Microsoft Azure y a los modelos de nube: pública, privada, híbrida y multicloud. Incluye un breve resumen de Git y GitHub." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;600;800&family=Roboto+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <img src="assets/nube.svg" alt="Ilustración de nube" class="brand-mark" />
+      <span class="brand-title">Azure y Defender</span>
+    </div>
+
+    <input type="checkbox" id="nav-check" class="nav-check" aria-hidden="true" />
+    <label for="nav-check" class="nav-toggle" aria-label="Abrir o cerrar menú">☰</label>
+
+    <nav class="site-nav" aria-label="Navegación principal">
+      <a href="#que-es-azure">¿Qué es Azure?</a>
+      <a href="#modelos-de-nube">Modelos de nube</a>
+      <a href="#Defender-For-Cloud">Defender For Cloud</a>
+      <a href="#recursos">Recursos</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section id="que-es-azure" class="card">
+      <h1>¿Qué es Microsoft Azure?</h1>
+      <p>
+        <strong>Microsoft Azure</strong> es la plataforma de computación en la nube de Microsoft.
+        Permite <em>construir</em>, <em>desplegar</em> y <em>administrar</em> aplicaciones y servicios
+        a través de una red global de centros de datos. Sus beneficios típicos incluyen
+        escalabilidad, pago por uso, seguridad y alcance global.
+      </p>
+
+      <div class="grid-2">
+        <div>
+          <h2>Servicios clave</h2>
+          <ul>
+            <li><strong>Cómputo</strong>: Máquinas virtuales, App Service, Functions, AKS.</li>
+            <li><strong>Almacenamiento</strong>: Azure Blob Storage, Files.</li>
+            <li><strong>Bases de datos</strong>: Azure SQL Database, Cosmos DB, PostgreSQL/MariaDB administrados.</li>
+            <li><strong>Red</strong>: Virtual Network, VPN Gateway, ExpressRoute, Azure DNS.</li>
+            <li><strong>IA y análisis</strong>: Azure AI Services, Machine Learning, Synapse.</li>
+            <li><strong>Seguridad y gobierno</strong>: Defender for Cloud, Policy, Monitor.</li>
+          </ul>
+        </div>
+        <figure class="hero-figure">
+          <img src="assets/nube.svg" alt="Nube estilizada representando servicios en la nube" />
+          <figcaption>La nube como base de servicios escalables.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="modelos-de-nube" class="card">
+      <h2>Modelos de nube</h2>
+      <ol class="list-steps">
+        <li><strong>Pública</strong>: Infraestructura y servicios ofrecidos por un proveedor a múltiples clientes (ej. Azure).</li>
+        <li><strong>Privada</strong>: Recursos dedicados para una sola organización (en sitio o alojados).</li>
+        <li><strong>Híbrida</strong>: Combina nube pública y privada con portabilidad de datos y apps.</li>
+        <li><strong>Multinube</strong>: Uso de más de un proveedor de nube (Azure, AWS, Google Cloud, etc.).</li>
+      </ol>
+    </section>
+
+    <section id="Defender For Cloud" class="card">
+      <h2>Defender For Cloud</h2>
+      <p>
+        <ol class="list-steps"></ol>
+        <strong>Defender</strong> es una familia de soluciones de seguridad integradas en el ecosistema de Microsoft, diseñada para proteger dispositivos, identidades,
+        aplicaciones, datos y cargas de trabajo en la nube. <em></em>  <em></em>. <strong>Principales variantes de Defender</strong> Microsoft Defender for Endpoint,
+        Microsoft Defender for Cloud, Microsoft Defender for Identity, Microsoft Defender for Office 365 y Microsoft Defender for Cloud Apps.
+      </p>
+
+      <div class="grid-2">
+        <div>
+          <h3>🧠 Funcionalidades clave</h3>
+          <pre><code>
+Análisis de amenazas en tiempo real
+Integración con Microsoft Sentinel para SIEM/SOAR
+Automatización de respuestas
+Evaluación continua de seguridad
+Cumplimiento normativo (ISO, NIST, GDPR, etc.)
+</code></pre>
+          <p class="note"> <code></code></p>
+        </div>
+        <aside>
+          <h3></h3>
+          <p> <em></em></p>
+          <img src="assets/perfil-placeholder.png" alt="" class="profile-proof" />
+          <p class="note"><code></code></p>
+        </aside>
+      </div>
+    </section>
+
+    <section id="recursos" class="card">
+      <h2>Recursos</h2>
+      <ul>
+        <li><a href="https://learn.microsoft.com/azure" target="_blank" rel="noopener">Documentación oficial de Azure</a></li>
+        <li><a href="https://learn.microsoft.com/azure/cloud-adoption-framework/scenarios/hybrid/" target="_blank" rel="noopener">Híbrida y multinube (Cloud Adoption Framework)</a></li>
+        <li><a href="https://code.visualstudio.com/download" target="_blank" rel="noopener">Descargar Visual Studio Code</a></li>
+        <li><a href="https://nodejs.org/en/download/" target="_blank" rel="noopener">Descargar Node.js y npm</a></li>
+        <li><a href="https://learn.microsoft.com/es-es/azure/defender-for-cloud/defender-for-cloud-introduction" target="_blank" rel="noopener">Introducción a Defender</a></li>
+        <li><a href="https://www.microsoft.com/es-co/security/business/cloud-security/microsoft-defender-cloud" target="_blank" rel="noopener">Defender XDR</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Contacto: <a href=>jspp@web.com</a> · © 2025 Joan Pino</p>
+    <p>Proyecto público: <a href="#" title="Reemplaza con el link a tu repo y/o GitHub Pages">Añade aquí tu enlace</a></p>
+  </footer>
+</body>
+</html>
